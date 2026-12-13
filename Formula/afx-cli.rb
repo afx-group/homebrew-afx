@@ -4,8 +4,8 @@
 class AfxCli < Formula
   desc "One front door to set up and govern AI coding agents across a team's machines"
   homepage "https://allforxproject.com/products/afx-cli"
-  url "https://github.com/afx-group/afx-cli/releases/download/v0.1.5/afx-cli-0.1.5.tar.gz"
-  sha256 "bb28a99f3373971bb2b7a8ee7ab55ccfe0f5c840321a6363a41796684107ee78"
+  url "https://github.com/afx-group/afx-cli/releases/download/v0.1.6/afx-cli-0.1.6.tar.gz"
+  sha256 "48aa31484c554eaf02470fba92a2f73a0b394d724c59cd7f77d2fb4ae4415f28"
   license "Apache-2.0"
 
   def install
